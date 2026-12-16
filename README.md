@@ -1,7 +1,11 @@
 # When Is an Online Update Worth the Compute? (Code & Protocol Release)
 
 Official code, pre-registered experimental protocol, unit tests, and lightweight result summaries accompanying the short paper:
-**"When Is an Online Update Worth the Compute? Efficacy, Boundaries, and Real-Series Evaluation of Frustration-Gated Test-Time Training"** (double-blind review release).
+**"When Is an Online Update Worth the Compute? Efficacy, Boundaries, and Real-Series Evaluation of Frustration-Gated Test-Time Training"**.
+
+- **Author**: Keming Xing ([ORCID: 0009-0009-3193-343X](https://orcid.org/0009-0009-3193-343X))
+- **Contact**: `kaimi2026@yeah.net`
+- **Zenodo Artifacts Archive**: [https://zenodo.org/records/25268129](https://zenodo.org/records/25268129) (`DOI: 10.5281/zenodo.25268129`)
 
 ## Repository Layout
 
@@ -17,8 +21,8 @@ Official code, pre-registered experimental protocol, unit tests, and lightweight
 
 ## Frozen Checkpoints & Raw Error Matrices (Zenodo Archive)
 
-Frozen multi-seed checkpoints and raw `.npz` stream/block error matrices (`phase5a_raw_clean_mse_matrices.npz`, `phase5b_jena_block_matrices.npz`) are archived separately on Zenodo (replace with anonymous review link / DOI):
-- Zenodo Archive: `https://zenodo.org/records/25268129` (DOI: `10.5281/zenodo.25268129`)
+Frozen multi-seed checkpoints and raw `.npz` stream/block error matrices (`phase5a_raw_clean_mse_matrices.npz`, `phase5b_jena_block_matrices.npz`) are archived on Zenodo:
+- Zenodo Archive: [https://zenodo.org/records/25268129](https://zenodo.org/records/25268129) (DOI: `10.5281/zenodo.25268129`)
 
 To run full bootstrap re-verification locally, extract the Zenodo archive's `results/` folder into the repository root.
 
