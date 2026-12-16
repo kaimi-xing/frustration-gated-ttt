@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.numba_cache/
+.pytest_cache/
+data/phase5_real/*.csv
+data/phase5_real/*.zip
+*.tmp
