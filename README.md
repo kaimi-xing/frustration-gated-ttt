@@ -5,6 +5,7 @@ Official code, pre-registered experimental protocol, unit tests, and lightweight
 
 - **Author**: Keming Xing ([ORCID: 0009-0009-3193-343X](https://orcid.org/0009-0009-3193-343X))
 - **Contact**: `kaimi2026@yeah.net`
+- **Preprint (Zenodo)**: [https://zenodo.org/records/25269905](https://zenodo.org/records/25269905) (`DOI: 10.5281/zenodo.25269905`)
 - **Zenodo Artifacts Archive**: [https://zenodo.org/records/25268129](https://zenodo.org/records/25268129) (`DOI: 10.5281/zenodo.25268129`)
 
 ## Repository Layout
@@ -49,3 +50,16 @@ We do **not** redistribute the raw Jena Climate CSV. To reproduce Phase 5B from 
 
 - **PonderTTT Adaptation**: `B6_PonderTTT` and `B6b_PonderTTT_Smooth` are local supervised-feedback adaptations with validation-set MSE calibration and additive clipped threshold updates (distinct from the original self-supervised quantile initialization and `|tau|`-scaled update in Sim, arXiv:2601.00894).
 - **Timing Proxy Note**: The `B4_LP` entries in `phase5b_jena_results.json["wallclock_audit"]` correspond to a simplified 6-term proxy in `scripts/run_phase5b_jena.py` (lines 434, 673) and are excluded from the paper's timing table; all formal prediction results and `A8` timings are unaffected.
+
+## Citation
+
+```bibtex
+@misc{xing2026frustrationttt,
+  title={When Is an Online Update Worth the Compute? Efficacy, Boundaries, and Real-Series Evaluation of Frustration-Gated Test-Time Training},
+  author={Xing, Keming},
+  year={2026},
+  publisher={Zenodo},
+  doi={10.5281/zenodo.25269905},
+  url={https://doi.org/10.5281/zenodo.25269905}
+}
+```
